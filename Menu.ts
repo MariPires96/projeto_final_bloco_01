@@ -3,6 +3,9 @@ import { colors } from "./src/util/Colors";
 import { LivroFisico } from "./src/model/LivroFisico";
 import { LivroDigital } from "./src/model/LivroDigital";
 
+
+// cores adicionadas 
+
 export function main() {
     let opcao: number;
 
