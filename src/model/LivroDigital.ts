@@ -20,7 +20,7 @@ export class LivroDigital extends Produto {
     public visualizar(): void {
         
         console.log("\n*****************************************************");
-        console.log("             DADOS DO LIVRO FÍSICO");
+        console.log("             DADOS DO LIVRO DIGITAL                    ");
         console.log("\n*****************************************************");
         console.log("ID do Produto: " + this.id);
         console.log("Título: " + this.nome);

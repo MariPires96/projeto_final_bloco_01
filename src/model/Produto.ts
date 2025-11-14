@@ -44,10 +44,6 @@ export abstract class Produto {
         this._autor = autor;
     }
 
-    public calcularReajuste(percentual: number): void {
-        this.preco += this.preco * (percentual/100);
-    }
-
     public abstract visualizar(): void;
 
 }
